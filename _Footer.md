@@ -1,0 +1,1 @@
+[Home](Home) · [Why EduAI](Why-EduAI) · [Who it's for](Who-Its-For) · [What it does](What-It-Does) · [How it's designed](How-Its-Designed) · [Data & trust](Data-and-Trust) · [Repository](https://github.com/OCTehckie18/EduAI_Suite_v2)
